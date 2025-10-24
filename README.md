@@ -1,0 +1,2 @@
+# nx
+School manejment
